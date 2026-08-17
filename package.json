@@ -1,0 +1,27 @@
+{
+  "name": "devops-lab1-app",
+  "version": "1.0.0",
+  "description": "DevOps Foundations & Continuous Integration Sample Application",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "jest --detectOpenHandles --forceExit",
+    "lint": "echo 'Running linter check...' && node -c src/app.js"
+  },
+  "keywords": [
+    "devops",
+    "ci-cd",
+    "jenkins",
+    "docker",
+    "express"
+  ],
+  "author": "Student",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
